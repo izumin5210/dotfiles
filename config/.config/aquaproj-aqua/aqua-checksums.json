@@ -1046,28 +1046,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.14/stripe_1.55.14_linux_arm64.tar.gz",
-      "checksum": "57C2E6A9647291D475AB011FA7C133A9EB8B3B1FA6F589CA1AE3FE7395B79694",
+      "id": "github_release/github.com/stripe/stripe-cli/v1.55.15/stripe_1.55.15_linux_arm64.tar.gz",
+      "checksum": "CF7BBDA1AE637F8F8B1ED2FA80EDE7694A5BD8F85C8847CB39A4C59990FBA16C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.14/stripe_1.55.14_linux_x86_64.tar.gz",
-      "checksum": "CFC9AF47378A0331334B16DA910812046957695244807E92706ED137B897A520",
+      "id": "github_release/github.com/stripe/stripe-cli/v1.55.15/stripe_1.55.15_linux_x86_64.tar.gz",
+      "checksum": "C9210819DFD19B5E077A0617AF7A6EAFFD8FB7295477F764D84EEEE39F4E7E45",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.14/stripe_1.55.14_mac-os_arm64.tar.gz",
-      "checksum": "97033EE87AB676B40213A19A71E40B5C22DF924063CA1EC3EDFE4AED155C8A15",
+      "id": "github_release/github.com/stripe/stripe-cli/v1.55.15/stripe_1.55.15_mac-os_arm64.tar.gz",
+      "checksum": "A6C0A05840FCD329E44DCDA959A1DCDD7A473516F20E8B670093570776C5B514",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.14/stripe_1.55.14_mac-os_x86_64.tar.gz",
-      "checksum": "BE2F54C652B14F7D0C0C38771BD163DDC6E1CBE1778B0EB0516B94EF876C33AF",
+      "id": "github_release/github.com/stripe/stripe-cli/v1.55.15/stripe_1.55.15_mac-os_x86_64.tar.gz",
+      "checksum": "A6AA531950E1747EFB18F78DDE16064EE1F93D3067C406AB9D867B9C06F7CA81",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.14/stripe_1.55.14_windows_x86_64.zip",
-      "checksum": "35735FBD7C655CF2FD7CEE4CA3ED4FA8B5877FFFAA91862282C4AEBB09C23339",
+      "id": "github_release/github.com/stripe/stripe-cli/v1.55.15/stripe_1.55.15_windows_x86_64.zip",
+      "checksum": "DDFD4733B4D9EE8E822B4DB2785623D2236C6426FCAA601320D7E9CBC7E877FF",
       "algorithm": "sha256"
     },
     {

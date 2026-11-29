@@ -23,7 +23,7 @@
     "typescript": "7.0.2",
     "typescript-language-server": "6.1.0",
     "vscode-langservers-extracted": "4.10.0",
-    "yaml-language-server": "1.25.0"
+    "yaml-language-server": "2.0.0"
   },
   "packageManager": "pnpm@12.23.0"
 }

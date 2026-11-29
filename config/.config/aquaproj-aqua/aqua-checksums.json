@@ -846,43 +846,43 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-darwin-arm64.tar.gz",
-      "checksum": "5C4D73018E00DD602531CE714625594FB693CBE110E6719DF2B043B0AE62AB1A",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-darwin-arm64.tar.gz",
+      "checksum": "52BB314BF0D48928FC15126CCCE42AA199275E29018BEF112A04AE8ACDCAAF14",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-darwin-x64.tar.gz",
-      "checksum": "415C05AE4262C89B8F24CA58C693BE5D969856AE909C086AA06996951FCA30EA",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-darwin-x64.tar.gz",
+      "checksum": "9655877C63F33BBB64508871E443FC05A5E4A87641C1BECD83A45717A4B15D90",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-linux-arm64-musl.tar.gz",
-      "checksum": "4FAEDAAA333B44D940CE5E38C223E829124AFFDBE5A6D3F694A69DD979A5A8D8",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-linux-arm64-musl.tar.gz",
+      "checksum": "9B250672FD320ECD349510DC1EC60C3F1F21216B2B5DAE637C2E228BF4F8FDD5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-linux-arm64.tar.gz",
-      "checksum": "6C5913A48C93B3A556B71C3BD9BF12C6BF9FBFBBBD2DCBD1D52A85C539751B9E",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-linux-arm64.tar.gz",
+      "checksum": "DD03F7616625FF8F13D952F641F0864A2300D73D0A751A682737615BD9F9A7A2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-linux-x64-musl.tar.gz",
-      "checksum": "6DBCD9EA8ED37B5ACBE279159AD0ED3A4AC614F5D7AE62D5BA51D32A85A589D7",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-linux-x64-musl.tar.gz",
+      "checksum": "BD5CCAFED63753322371D24B6676FE9A773EF5F9961D22EA225C1B287BE28D57",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-linux-x64.tar.gz",
-      "checksum": "84C4773BCF4A217F4083CD7B2A91E4CEE6103CF42426C1282EF37D308F55A410",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-linux-x64.tar.gz",
+      "checksum": "B515E29F2AC1ADC0FBE63173414A6682827BAFF24F17E7AD3476821BDEF236AC",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-win32-arm64.zip",
-      "checksum": "9584890DB13A8BCD9A77556F3455E37718A17A31C0AEE0254CF8D8AC6B3A8DF1",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-win32-arm64.zip",
+      "checksum": "D38E823FAD07B42EDBBA6206C56DCB3B5BCF1A6E18A6BA7CD0602490C02FB186",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.21.0/pnpm-win32-x64.zip",
-      "checksum": "4FB64BB37E46C788309E0FD4EA93BEB512546FDC7348121194FB704FBB72C09C",
+      "id": "github_release/github.com/pnpm/pnpm/v12.23.0/pnpm-win32-x64.zip",
+      "checksum": "1A954BDC1B15FF036294279391D01A09407B7D46FF972A59D81F23BECCE96C1C",
       "algorithm": "sha256"
     },
     {

@@ -183,8 +183,8 @@ importers:
         specifier: 0.29.0
         version: 0.29.0(supports-color@8.1.1)(typescript@7.0.2)
       '@informalsystems/quint-language-server':
-        specifier: 0.19.0
-        version: 0.19.0
+        specifier: 0.21.0
+        version: 0.21.0
       '@mermaid-js/mermaid-cli':
         specifier: 11.17.1
         version: 11.17.1(@babel/core@7.29.7(supports-color@8.1.1))(@babel/template@7.29.7)(puppeteer@25.5.0)(tailwindcss@4.3.3)
@@ -609,13 +609,13 @@ packages:
   '@iconify/utils@3.1.4':
     resolution: {integrity: sha512-b1S7B1k9ohZ+iNTi2ATxbRYG9fTrJmUT0rc46bvVnNxqNRGW7dyo/vRREwyniI5IRN2RSJHDcm+s3BjWrSAjHw==}
 
-  '@informalsystems/quint-language-server@0.19.0':
-    resolution: {integrity: sha512-ZUw8iXufhyy4+/LQWJ6e7yjvmUZeu8zslG9EUyL0AftoZ751m6+uX5n0kqWAbTPq5KbE3ch8cz1zc83K7QOMUw==}
+  '@informalsystems/quint-language-server@0.21.0':
+    resolution: {integrity: sha512-pjs1QNi9MyzC36cUEirUiw98Ne093UNc0Lx6ZTSDF1Na02/1O4eW+kaGDiZbzyShny8vE/EW7AzPnWCsFqizdw==}
     engines: {node: '>=18'}
     hasBin: true
 
-  '@informalsystems/quint@0.31.0':
-    resolution: {integrity: sha512-raRl+qhtx7ciL8ZwKSt26XZAJxB4OmbyXCkWsMPJ0f603GbyjBrpE3etdVALRJqhfd8eqoKTxg7VkWSzuQgyCw==}
+  '@informalsystems/quint@0.34.0':
+    resolution: {integrity: sha512-+lErYsupIixqctj52iu1ddw+0zQ5P9JUff66XjgNvxCVGht+SXT9OFuHVRbW5Wv25jYSe/A+w/lEar+Tu3SJbg==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -4136,15 +4136,15 @@ snapshots:
       '@iconify/types': 2.0.0
       import-meta-resolve: 4.2.0
 
-  '@informalsystems/quint-language-server@0.19.0':
+  '@informalsystems/quint-language-server@0.21.0':
     dependencies:
-      '@informalsystems/quint': 0.31.0
+      '@informalsystems/quint': 0.34.0
       json-bigint: 1.0.0
       vscode-languageserver: 7.0.0
       vscode-languageserver-textdocument: 1.0.14
       vscode-uri: 3.1.0
 
-  '@informalsystems/quint@0.31.0':
+  '@informalsystems/quint@0.34.0':
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@grpc/proto-loader': 0.7.15
@@ -4165,6 +4165,7 @@ snapshots:
       line-column: 1.0.2
       lodash: 4.18.1
       lodash.clonedeep: 4.5.0
+      protobufjs: 7.6.6
       seedrandom: 3.0.5
       tar: 7.5.23
       yargs: 17.7.3

@@ -16,12 +16,28 @@ local function tilde(path)
   return path
 end
 
+-- どの app に実行させるかは推測できない。1 台しか繋がっていなければそれで確定するが、
+-- 手元の Mac とリモートの Mac の app が同じサーバーに繋がっている状況では取り違えると
+-- 別のマシンの画面が動くので、選ばせる。
 local function app_client_id()
+  local apps = {}
   for _, c in ipairs(rex.call("client.list", {}).clients or {}) do
     if c.info and c.info.kind == "app" then
-      return c.client_id
+      apps[#apps + 1] = c
     end
   end
+  if #apps == 1 then
+    return apps[1].client_id
+  end
+  if #apps == 0 then
+    error("ws: Rex app が接続されていないのでセッションを切り替えられません")
+  end
+  local labels = {}
+  for i, c in ipairs(apps) do
+    labels[i] = c.info.label or c.client_id
+  end
+  error(("ws: app が %d 台繋がっています。REX_CLIENT か -C で選んでください (%s)")
+    :format(#apps, table.concat(labels, ", ")))
 end
 
 -- client action は action を動かしたクライアント自身が実行する。キー起動なら呼び出し元が
@@ -33,11 +49,7 @@ local function perform(ctx, action, args)
     rex.client.queue(action, args)
     return
   end
-  local id = app_client_id()
-  if not id then
-    error("ws: Rex app が接続されていないのでセッションを切り替えられません")
-  end
-  rex.call("client.perform", { client_id = id, action = action, args = args })
+  rex.call("client.perform", { client_id = app_client_id(), action = action, args = args })
 end
 
 local function sessions(host)

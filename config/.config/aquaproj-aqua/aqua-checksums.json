@@ -161,43 +161,43 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-darwin-arm64.tar.gz",
-      "checksum": "F3E60680BDED36E66E7C3FA660A9F4497D0D04C3D635E589BD064CC8659C46AA",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-darwin-arm64.tar.gz",
+      "checksum": "9E12E73E17DAB594367D16D3A03B14BEC5094F3045F0978BDC6BB2A86490D7AF",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-darwin-x64.tar.gz",
-      "checksum": "BC24B88939FDA8E227E1562D98EF23E012C74F9C59FAD343864412DFBF73B18B",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-darwin-x64.tar.gz",
+      "checksum": "CAD80379EC38C3DCD05102D16C509045A25B8E79C6DB95A459DA6DC684BD7368",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-linux-arm64-musl.tar.gz",
-      "checksum": "EDD1469C88EB3A059AB80FE9F17A48DB32F781D19AF387D667E05204776A91DD",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-linux-arm64-musl.tar.gz",
+      "checksum": "652EA3A90F4CA835947D8689BF1960423F03C05DC7217564F5C2A642ACBF8567",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-linux-arm64.tar.gz",
-      "checksum": "9AFDB0CBA448BBF4F86CDC7D3FCAC91DDCA5E738B7CABF30758520F5A3CA3E5B",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-linux-arm64.tar.gz",
+      "checksum": "763F46C185AB77FF9B6764F8E1ED70735A057EC928EF5440D19CADCE1B2BBE7E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-linux-x64-musl.tar.gz",
-      "checksum": "D68C8E1D3297DD251ED13E3D576F28C964CC98738565087D5101839BA829681F",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-linux-x64-musl.tar.gz",
+      "checksum": "DBAC6D193FDF01ACA5630DA4E5BC45BC3BAF4C3D8598FB7E2A42188ED666C60A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-linux-x64.tar.gz",
-      "checksum": "161135D81B11F9990C30B45F3D7875142000F712992C72C3718469B6F99488BC",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-linux-x64.tar.gz",
+      "checksum": "CCC2F6339C705BDC8DFC27AC667EE09043D14FF1363A99FCA4E5DAF43EC98AA5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-win32-arm64.zip",
-      "checksum": "FF4654D46E20737455CF752B340A83D8F26B9237597D241E3BDF791C4273D82B",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-win32-arm64.zip",
+      "checksum": "4A93C10061E4F33C60B7387A2C133AEB6C4D3EFF8C707C7A6BF07E88F88C03D7",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.334/claude-win32-x64.zip",
-      "checksum": "6FA2865A952C28EA0D4CDAE13D719F2AABB56D71E5901938E1D0AC49DF111BCD",
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.335/claude-win32-x64.zip",
+      "checksum": "A0720CE37B758366A4464BAD0AC5FAC0B0E5ADEB1BE6EBEFC114C5B9F3829A63",
       "algorithm": "sha256"
     },
     {

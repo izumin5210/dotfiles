@@ -28,7 +28,7 @@ packages:
   - name: x-motemen/ghq@v1.12.0
   - name: jesseduffield/lazygit@v0.66.3
   # vim
-  - name: neovim/neovim@v0.12.6
+  - name: neovim/neovim@v0.12.7
   - name: tree-sitter/tree-sitter@v0.27.2
   # shell
   - name: starship/starship@v1.27.0

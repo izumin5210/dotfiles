@@ -716,28 +716,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_darwin_amd64",
-      "checksum": "D33EEE0DA0F92835B3562E9767A05CEE7E4EAEEF47DAA03BFD09DA17B4B590A6",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_darwin_amd64",
+      "checksum": "443074CBEDA9421D3733E33F2600F918F92A0E3386DFD012379A7C933F06E89D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_darwin_arm64",
-      "checksum": "B7C872DB63553CCFFC7253ABA3ED7D4885A27D83F1BA567B1138C6315A5847E5",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_darwin_arm64",
+      "checksum": "F47C095E05B61181986AE2043FF5025B6B7232AC194A75F519AB3F8E364653A9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_linux_amd64",
-      "checksum": "76E77641FAA025814B77F153B29796B8E6FA2FCA03E0C76A691608B86C7EA7BF",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_linux_amd64",
+      "checksum": "F2492D84C0608CCCADABF7B1F94F0B669352F17C5D19ECAC5F1418B6835F5E41",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_linux_arm64",
-      "checksum": "5F2DB09DAE91FCA848F7ADBDD014632E921A383863A2AD7E0450AD3ABA0C6489",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_linux_arm64",
+      "checksum": "80D76B688845A088C186A33842AB92678DE473535E8C4A52A8777D0C69BD435A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_windows_amd64.exe",
-      "checksum": "13629CE28442CA80B6B5A819F7574AB39E1C28C6E26734CA816C9714E04851DF",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_windows_amd64.exe",
+      "checksum": "78A8D36B2E43FB791F47E34A8185F0252DA0111DBA89F86BC66482D0815859A5",
       "algorithm": "sha256"
     },
     {

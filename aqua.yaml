@@ -11,5 +11,5 @@ registries:
     ref: v4.594.0 # renovate: depName=aquaproj/aqua-registry
 packages:
   - name: JohnnyMorganz/StyLua@v2.6.0
-  - name: mvdan/sh@v3.14.1
+  - name: mvdan/sh@v3.15.0
   - name: rhysd/vim-startuptime@v1.3.2

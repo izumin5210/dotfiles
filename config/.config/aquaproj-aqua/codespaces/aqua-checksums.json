@@ -1,18 +1,18 @@
 {
   "checksums": [
     {
-      "id": "github_release/github.com/rossmacarthur/sheldon/0.8.5/sheldon-0.8.5-aarch64-apple-darwin.tar.gz",
-      "checksum": "6E47F10A25F165B095EB2BDE1AB617D4D34AD6F3FF2CA984167CA94FADD52730",
+      "id": "github_release/github.com/rossmacarthur/sheldon/0.8.6/sheldon-0.8.6-aarch64-apple-darwin.tar.gz",
+      "checksum": "81EA2BBBEBCD97418A88A1420512D145730888709C3672262A7DB940EE3738F3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/rossmacarthur/sheldon/0.8.5/sheldon-0.8.5-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "1F6B792E49E259F7C313E9921C8D4AD638D827ABC2C023EFE0588A55678F9A3E",
+      "id": "github_release/github.com/rossmacarthur/sheldon/0.8.6/sheldon-0.8.6-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "166A334DEFA72BEF306CA95A61EB2F2CF766BEB55C8BB837BE3188B21E401582",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/rossmacarthur/sheldon/0.8.5/sheldon-0.8.5-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "80AA0BE617072C278D67FD6C5FBCE4903D3801D78B6ABF8F058F0648D2242C78",
+      "id": "github_release/github.com/rossmacarthur/sheldon/0.8.6/sheldon-0.8.6-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "1903ADBEDE5FBCAC3037E21C8A0CEE203F71192419408A44900028136E1B96E5",
       "algorithm": "sha256"
     },
     {

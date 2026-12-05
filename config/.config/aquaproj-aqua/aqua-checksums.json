@@ -796,28 +796,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.173.0/codex-package-aarch64-apple-darwin.tar.gz",
-      "checksum": "128AAC3BC103EC9BCEB98245B3354D3FEB064291D80EE4895753B9174EF6E13C",
+      "id": "github_release/github.com/openai/codex/rust-v0.174.0/codex-package-aarch64-apple-darwin.tar.gz",
+      "checksum": "60613F4F92D319FFC3065B8C07BB1339069EAEC7B8E29050C69AED1F59224EF5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.173.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "607DAED39194A57A0CE487E8DD201004C7648E2A07E7BDA7D03A275F03E1A24C",
+      "id": "github_release/github.com/openai/codex/rust-v0.174.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "9F1BB312A958178AC3E08A1CADB39A9F1A7EAA8DB49DE69108E53C4500A5E90A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.173.0/codex-package-x86_64-apple-darwin.tar.gz",
-      "checksum": "9E8538D101268D503E3659BEB38FFC77D07CAE583E46CFDDA7D897CA21D780C6",
+      "id": "github_release/github.com/openai/codex/rust-v0.174.0/codex-package-x86_64-apple-darwin.tar.gz",
+      "checksum": "E42D50F29BDC504EA98813F3057A03A56B806B1AD972A389B27BD86A528BFA2B",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.173.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
-      "checksum": "898C1F28FEB61D663993A101C2F63C6880FA8922E87E0933CFA3E88F7479F9C0",
+      "id": "github_release/github.com/openai/codex/rust-v0.174.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+      "checksum": "046E192BF216EE99937A2FBFEC376446A1AA3FC4983099E5F7B2F037C76B7BEE",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.173.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "9EA3669C8878DE6578D8AD86653362D9F06B2BC285247A15857A7F845CE13DEC",
+      "id": "github_release/github.com/openai/codex/rust-v0.174.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "C354D08714521549F1B7F68DE00C1ECEAB1672EF621F421E803BA056A7A51013",
       "algorithm": "sha256"
     },
     {

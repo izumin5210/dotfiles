@@ -316,23 +316,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.22.0/delta-0.22.0-aarch64-apple-darwin.tar.gz",
-      "checksum": "1BAA389D6DE21E41F6DE8A328ED2E19A4FDEF6112641420BF591EAD50299CAB5",
+      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "59D7C09BF77D0E7C16DE6A763401192A0FB21D72F76D037CAA75493FBBFA751E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.22.0/delta-0.22.0-aarch64-unknown-linux-gnu.tar.gz",
-      "checksum": "9F462D3FFB74D188964F2F0C408619F1D63F60425F87F3DCE83BAB0DB1C71313",
+      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-aarch64-unknown-linux-gnu.tar.gz",
+      "checksum": "372F3247B8A53201F254A914AFEBF168E56428D2BB4A2066C6CDF917C6A2BA21",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.22.0/delta-0.22.0-x86_64-pc-windows-msvc.zip",
-      "checksum": "C9E1EB86CCEAA4713C47BDEB4CE2476B78AC7F1082DAC8B9CB66CAD508CBDD5C",
+      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-x86_64-pc-windows-msvc.zip",
+      "checksum": "8DAFC839DEC532F0C6AAB7CBBDB346D61F86774F27A910E0D3ECC1E36A5C2423",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.22.0/delta-0.22.0-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "04BC8CDE7E73E8603CE75FE6054453F316CA47263AA7D5832748AB442F5AD051",
+      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "1472CAD04C27EF25E986A04BDEC77F8EB0C2BA3B1A8C9C0A5AC5440E2A10C17A",
       "algorithm": "sha256"
     },
     {

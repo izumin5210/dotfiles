@@ -208,8 +208,8 @@ importers:
         specifier: 0.16.0
         version: 0.16.0
       '@upstash/context7-mcp':
-        specifier: 4.9.2
-        version: 4.9.2(supports-color@8.1.1)
+        specifier: 4.9.3
+        version: 4.9.3(supports-color@8.1.1)
       '@vtsls/language-server':
         specifier: 0.3.0
         version: 0.3.0
@@ -1425,8 +1425,8 @@ packages:
   '@upsetjs/venn.js@2.0.0':
     resolution: {integrity: sha512-WbBhLrooyePuQ1VZxrJjtLvTc4NVfpOyKx0sKqioq9bX1C1m7Jgykkn8gLrtwumBioXIqam8DLxp88Adbue6Hw==}
 
-  '@upstash/context7-mcp@4.9.2':
-    resolution: {integrity: sha512-wMVBv5ru33eo/+guvm4LtScvrfuO3QlP6sXOosUB7u05+1SSlV9vFx8gglhnFt13b3t2DcDFSGytC+UjbkCzLQ==}
+  '@upstash/context7-mcp@4.9.3':
+    resolution: {integrity: sha512-4BeGlx7Y68DBjcmo5YZ8fYiWquZJdjjLM6GWm+7e/lhHAucWzbqoaOshxvsjddkwO0S68p0Tm7AORY2eRCMksQ==}
     engines: {node: '>=20.18.1'}
     hasBin: true
 
@@ -5096,7 +5096,7 @@ snapshots:
       d3-selection: 3.0.1
       d3-transition: 3.0.2(d3-selection@3.0.1)
 
-  '@upstash/context7-mcp@4.9.2(supports-color@8.1.1)':
+  '@upstash/context7-mcp@4.9.3(supports-color@8.1.1)':
     dependencies:
       '@modelcontextprotocol/node': 2.1.2(@modelcontextprotocol/server@2.4.0)
       '@modelcontextprotocol/server': 2.4.0

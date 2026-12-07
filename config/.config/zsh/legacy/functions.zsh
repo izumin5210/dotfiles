@@ -33,15 +33,15 @@ _tmux_session() {
 
 _register_keycommand '^tm' _tmux_session
 
-_herdr_workspace() {
-  _buffer_replace <<<"ws"
+_rex_workspace() {
+  _buffer_replace <<<"rex do ws"
   zle accept-line
   zle reset-prompt
 }
 
-# herdr のセッション切り替え (config.toml の prefix+s) と揃える。herdr の中では
-# ctrl+t が prefix に食われてこの chord は発火しないが、そちらは popup が担当する。
-_register_keycommand '^ts' _herdr_workspace
+# rex の中では cmd+k が ws を担当するので、この chord は rex の外のシェル (ghostty 直など)
+# からの入口。CLI 経由の client action なので Rex app の Remote Control が必要。
+_register_keycommand '^ts' _rex_workspace
 
 #  git interactive operations
 #--------------------------------

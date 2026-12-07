@@ -238,8 +238,8 @@ importers:
         specifier: 0.0.9
         version: 0.0.9(supports-color@8.1.1)(ws@8.23.1)
       skills:
-        specifier: 1.10.0
-        version: 1.10.0
+        specifier: 1.10.1
+        version: 1.10.1
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -3204,8 +3204,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  skills@1.10.0:
-    resolution: {integrity: sha512-GCi3k1IoaJuRlra9ebby+ANYphAnkBiehRm6ql+FIGA33pM6cLGTWLyrzC+Pxt5HIT95q5o92niW8B0oKWM2fQ==}
+  skills@1.10.1:
+    resolution: {integrity: sha512-1MeCSbmkj2h67upAOckv0Wvo22hjnghhJGp7NeBWkmWe0+1Pmmat5apbNd+RfmzpJZHMyD00Ztk+YojglGS6bQ==}
     engines: {node: '>=22.20.0'}
     hasBin: true
 
@@ -7016,7 +7016,7 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  skills@1.10.0:
+  skills@1.10.1:
     dependencies:
       nostics: 1.4.0
       tar: 7.5.24

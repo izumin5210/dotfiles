@@ -23,7 +23,7 @@ packages:
   # python
   - name: astral-sh/uv@0.13.12
   # git
-  - name: cli/cli@v2.106.0
+  - name: cli/cli@v2.106.1
   - name: dandavison/delta@0.23.0
   - name: x-motemen/ghq@v1.12.0
   - name: jesseduffield/lazygit@v0.66.3

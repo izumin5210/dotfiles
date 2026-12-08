@@ -46,7 +46,7 @@ packages:
   - name: github/copilot-language-server-release@1.576.0
   # CLI for cloud services
   - name: auth0/auth0-cli@v1.40.0
-  - name: aws/aws-cli@2.43.2
+  - name: aws/aws-cli@2.43.3
   - name: stripe/stripe-cli@v1.55.20
   # tools
   - name: junegunn/fzf@v0.75.0

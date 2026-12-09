@@ -406,28 +406,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.576.0/copilot-language-server-darwin-arm64-1.576.0.zip",
-      "checksum": "F3D8280C92D3C399C49596280F8011F96D85911C244270B6D4CC753BAF537DC9",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-darwin-arm64-1.577.0.zip",
+      "checksum": "86719065F0F3656C59E18FF882A6345F582554D3799D9FFFE363F21B40D90C80",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.576.0/copilot-language-server-darwin-x64-1.576.0.zip",
-      "checksum": "46AA45CDCB568B689DDD8C4B22A6C090A6B2F1F84DB2DF076FB32A9505F2B8F6",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-darwin-x64-1.577.0.zip",
+      "checksum": "1BF505119625D1C1FE477548FA44CF77EDCCE699CD5BDAADCC78E23A5F82D9DB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.576.0/copilot-language-server-linux-arm64-1.576.0.zip",
-      "checksum": "E725619E55AD7BC9261602AD916D4FAE19B4BC0C960D7D70F2A9CD5E85FF1D07",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-linux-arm64-1.577.0.zip",
+      "checksum": "109D607A2F92954824CC9F6F33EF51A2944595F29AE5576688E515C3B8214B88",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.576.0/copilot-language-server-linux-x64-1.576.0.zip",
-      "checksum": "2AC4B9869FA6271E8104C86F1F248A4C550121DA90FFA371EB9324BC9F8AF768",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-linux-x64-1.577.0.zip",
+      "checksum": "E9B35EE13ABD1347231CC6EAAB92424A450754230D18DFB7BDF631C08AAAF289",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.576.0/copilot-language-server-win32-x64-1.576.0.zip",
-      "checksum": "3338C1718ED02DB1212C57F00A5101F1EF0F862F35BFAB8D6047C9F85A2EC7C7",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-win32-x64-1.577.0.zip",
+      "checksum": "AD9C5922E47542D590F762E937F6BB294AC81ED8DF0D9D618A0C26950F2EBBB8",
       "algorithm": "sha256"
     },
     {

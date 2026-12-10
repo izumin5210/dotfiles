@@ -13,4 +13,4 @@ allowBuilds:
   puppeteer: true
 overrides:
   "@informalsystems/quint>adm-zip": 0.6.1
-  "@informalsystems/quint>tar": 8.1.4
+  "@informalsystems/quint>tar": 8.1.5

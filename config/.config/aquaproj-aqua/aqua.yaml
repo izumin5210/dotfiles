@@ -63,7 +63,7 @@ packages:
   - name: sxyazi/yazi@v26.9.1
   - name: jorgerojas26/lazysql@v0.7.0
   - name: oven-sh/bun@bun-v1.4.5
-  - name: anthropics/claude-code@v2.1.345
+  - name: anthropics/claude-code@v2.1.346
   - name: openai/codex@rust-v0.174.0
   - name: tombi-toml/tombi@v0.11.7
   - name: vercel-labs/agent-browser@v0.45.0

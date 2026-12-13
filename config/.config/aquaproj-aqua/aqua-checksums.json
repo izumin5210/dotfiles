@@ -1266,33 +1266,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.3/bin/darwin/amd64/kubectl",
-      "checksum": "82DB1BC2B466E9F46ED36D609D8C10523A425664E6E648A666DF252B9502FE9E",
+      "id": "http/dl.k8s.io/v1.37.4/bin/darwin/amd64/kubectl",
+      "checksum": "C05CA5243893C412800AAE8F5FBEC76408775BC4DF5BFF20C0D174CC8A51F410",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.3/bin/darwin/arm64/kubectl",
-      "checksum": "7AC1234E7731E902E5AB2153E2ED29BBE7ABDDD7B0BE5FFD94AFB7DF47DA8F27",
+      "id": "http/dl.k8s.io/v1.37.4/bin/darwin/arm64/kubectl",
+      "checksum": "8D1FA50CC2F7D4BCE004A0FD91C3E4D25CB4F8AF4BA72C0CA2F6087C594B4E70",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.3/bin/linux/amd64/kubectl",
-      "checksum": "9A1B55AF2795B25DD288DBEF62387DB9B5530087AB918D28C6AD067F2E3CB07C",
+      "id": "http/dl.k8s.io/v1.37.4/bin/linux/amd64/kubectl",
+      "checksum": "DBB78632A3CE9F64C5DBE98BF4200D3063EF67F806745CDF95CAF0E1497F4CA8",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.3/bin/linux/arm64/kubectl",
-      "checksum": "DA160B41491CC5C5E575D78BB665810FB900F70FAD666D834094B24EC56D304F",
+      "id": "http/dl.k8s.io/v1.37.4/bin/linux/arm64/kubectl",
+      "checksum": "266DA77A984D697E61062C7E37DDFEE81B95804913EA7E564A9188A04784D871",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.3/bin/windows/amd64/kubectl.exe",
-      "checksum": "98EE2CE86421B2E2FF24B4D3C081883487694371B8CA2E40E125F413677A5337",
+      "id": "http/dl.k8s.io/v1.37.4/bin/windows/amd64/kubectl.exe",
+      "checksum": "F167B827E2592AB050128D6D73C6D369FAD6E6092B89C27EF1C48B923688ACEE",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.3/bin/windows/arm64/kubectl.exe",
-      "checksum": "BF55DC93D14E9A49A57224E78088B6BB387564FF94C69090AC0ED22120F7F1F3",
+      "id": "http/dl.k8s.io/v1.37.4/bin/windows/arm64/kubectl.exe",
+      "checksum": "70169E0334A33371BD9581B30CCBC74FB74C862154C8695A3DB13256C1608D17",
       "algorithm": "sha256"
     },
     {

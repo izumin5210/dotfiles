@@ -56,28 +56,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-darwin-arm64.tar.gz",
-      "checksum": "79149584320A23BD5FCD5BC31F47A1975ACD8A4560A0E89036BB1016FA61687F",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-darwin-arm64.tar.gz",
+      "checksum": "989887857042EE424E0685F2C75CF0081E4E939A56FFCBAC4B4A393988066993",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-darwin-x64.tar.gz",
-      "checksum": "6F2174ECE5EC63BCD9D5B22B2C902445C1CD9045FAFE48C62602448EBF4C09CC",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-darwin-x64.tar.gz",
+      "checksum": "3072A274B6B912A3B5C683D908F54D25BE24B09DF89A2F4EEF39376766087BD4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-linux-arm64.tar.gz",
-      "checksum": "17B8E401A874440ADEB649E5024C364F2BB9D15156C74A40E56D1AE9A1B2E4F2",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-linux-arm64.tar.gz",
+      "checksum": "DAF2D6378FB77F33276918503E2BEF365C68F5B53961E0A6A66AE22657340E6D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-linux-x64.tar.gz",
-      "checksum": "93AD326B10F6C00911DD8C450FA098332DBD8F9F45D1052F5636A2D54479B947",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-linux-x64.tar.gz",
+      "checksum": "A43117EA088FF99C5B312E57C2D491D5FE4D31C9014550778D95AEE1E356A558",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-win32-x64.zip",
-      "checksum": "4A3DC851B3B31E7B75A23F645D1BA4A2137579A55F5FA4EDBB17A3E2A6254044",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-win32-x64.zip",
+      "checksum": "2E4C5E5BF7C0EFC88AF194C16E5DEFE2BDA684ED9C26BDCDFEB8408CA889E95C",
       "algorithm": "sha256"
     },
     {

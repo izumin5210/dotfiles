@@ -1166,33 +1166,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-linux-arm64.gz",
-      "checksum": "34FCC5C4FA7BDD2058A2A45A03B6EB9A49B03A93B6D52EC750F99B1516D98D33",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-linux-arm64.gz",
+      "checksum": "E6F441FAC912F570D5ACB20102207D72ED7DD45CE4F14DB6396E1A72EFBBB1E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-linux-x64.gz",
-      "checksum": "7ED56D152C52437397B9FCAA43CF341F49933CECC1CA291843F0D347C6E2CB3A",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-linux-x64.gz",
+      "checksum": "7E2749220BEB2AA6CFDDE777B71539BD6DFBBCAF6AD5ECF5C2FE19EEEABB2C6E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-arm64.gz",
-      "checksum": "5A08B66E5713B0C69691611250B2191D07139647A3C6E39BA85954284B634D2D",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-macos-arm64.gz",
+      "checksum": "81BF1414C73C7256CF30BF4C82A9F962B1AEE49FA610FF540C5459D02FFFBA28",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-x64.gz",
-      "checksum": "FEFE3A26E93D4EF7A16711C18587801D7D96C3DEC3305DB112FE4143CD900D91",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-macos-x64.gz",
+      "checksum": "453BA0FEE336703215130066B346B12912B15146BEDB9FE16D72DBC02B2BDC10",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-windows-arm64.gz",
-      "checksum": "45BE92C6537758F7C9A880F4598D45B435B6FA0B5A4AB5D48284B1E9B2225A11",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-windows-arm64.gz",
+      "checksum": "97C3DA7A3039136E4E92C22DC1C3BF1A1DC6739E5B0CFE45B28ED623241DF589",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-windows-x64.gz",
-      "checksum": "230779EE4A729E3044D4A8ED57490B776EA1BAC0671D12AFBD6F5B4D1878F1D0",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-windows-x64.gz",
+      "checksum": "A4F2BFB505EB1EB0BBF77FCC18201208F29EDA3302C33D0177E19E990E2EFBF6",
       "algorithm": "sha256"
     },
     {

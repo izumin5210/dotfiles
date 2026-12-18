@@ -1196,28 +1196,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.0/agent-browser-darwin-arm64",
-      "checksum": "BDD665CDDEFCC61488E0FFE383D7AEE33D47B7A6B5B36DC75AE10D1E827826F7",
+      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.1/agent-browser-darwin-arm64",
+      "checksum": "2D066F18D715EF7E89EB5BD4026CD2A266E9532C9E1DCD07FE018BDF87183FC7",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.0/agent-browser-darwin-x64",
-      "checksum": "4696167AF4C90394C1CD1DA78D461F39BD074D3E0D686AC57CF67B29E28B2171",
+      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.1/agent-browser-darwin-x64",
+      "checksum": "8BEDFD15FFC822F171EA835272D2AFB0524489ECBF1204EA4D52D8C8DCF17E7B",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.0/agent-browser-linux-arm64",
-      "checksum": "DCDAB91AE7CE8EE3BD6A189E3E5CE41B8F713E4B07C25CB18506B984960CD224",
+      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.1/agent-browser-linux-arm64",
+      "checksum": "DFB777DC8730ED24DDBB9F832265307D3027C302660A04BD6C83F60FC7DC78C3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.0/agent-browser-linux-musl-x64",
-      "checksum": "2F546D64DCF5FACA94B8B98EFFA78233FFE25DE1D7B78C8392AC444E6E9858B3",
+      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.1/agent-browser-linux-musl-x64",
+      "checksum": "34C35E3092926AC095DC36A1772980463A1D10012D2A93699BC253869B013A55",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.0/agent-browser-win32-x64.exe",
-      "checksum": "191A4A04BED6FBECC0260EB0FE73F1AB3779A9595BB74E414606B4F57A0FF120",
+      "id": "github_release/github.com/vercel-labs/agent-browser/v0.45.1/agent-browser-win32-x64.exe",
+      "checksum": "A90D64F8B010B0FCBA570B4835CCBF8E5B6CA3B0AC9BC325ECB03FA96B19FA29",
       "algorithm": "sha256"
     },
     {

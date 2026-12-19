@@ -214,8 +214,8 @@ importers:
         specifier: 0.3.0
         version: 0.3.0
       '@vue/language-server':
-        specifier: 3.4.1
-        version: 3.4.1(typescript@7.0.2)
+        specifier: 3.4.2
+        version: 3.4.2(typescript@7.0.2)
       any-script-mcp:
         specifier: 0.3.0
         version: 0.3.0(supports-color@8.1.1)
@@ -1497,20 +1497,20 @@ packages:
   '@vue/compiler-ssr@3.5.47':
     resolution: {integrity: sha512-7Ck+2eIkftCCw/07GaGJhPoH5UB2GLmP4XQz5BjyVyuL0CEKw0WQvLVb0iTdhMsSdcvcWfKTC+/Tf/NJGOa27w==}
 
-  '@vue/language-core@3.4.1':
-    resolution: {integrity: sha512-xY85jN20QD7ixRF0vKxm2LsQrD6zNHkP9uQe056lA1hm8JS92prpABJkeBI7NVm28FqlKv+xtvq6zrTMKsVcqw==}
+  '@vue/language-core@3.4.2':
+    resolution: {integrity: sha512-2ocHzQNw92bumdNmGtjSkYar1qSWMMSRWq7pY/7nxrKNUJR1Lr3w8G0LCdmHnoN9W2k5yQTzjTUFkFhyeHS9sw==}
 
   '@vue/language-plugin-pug@3.2.9':
     resolution: {integrity: sha512-EaRtg3/1TQo9D20nBex1G3NtWElJbSgiiisZe6TwiNKpSCRwFmmvuAkz+AfMmsQc53si3zbkApU8RF0o6ULQag==}
 
-  '@vue/language-server@3.4.1':
-    resolution: {integrity: sha512-BLc5FrNs5DIumMQ1ZGu0GVTQrXDV44jAQhbLmJjgsDFU5tbBhezlAwkrzf7M+blZbNIMXwCUNxJk/3CMYpkKyQ==}
+  '@vue/language-server@3.4.2':
+    resolution: {integrity: sha512-DUrbW6ONfOIucVJgTQ2kG/+IUlTHsDN03JEpy68idSu6bGGep3KisHigcwRC0pA7FVo4dJ+RAeijct0ZR+tLKA==}
     hasBin: true
     peerDependencies:
       typescript: '*'
 
-  '@vue/language-service@3.4.1':
-    resolution: {integrity: sha512-OEJM9wvH5N8dEhUqt8PB52cCwdO6CZQE8JMyjWyhSEvD2Ao71EnV+s+tpifKb4hhjHPzZB4PiFXqk1FyLy2G4A==}
+  '@vue/language-service@3.4.2':
+    resolution: {integrity: sha512-UoGzLLSZFimc22qCUaz+/1S7K739NSGahJ+k3BDG7c1ecAYnGRA12cAy1Df5r8vMK03mYrsuWu4bqcAkICyixw==}
 
   '@vue/reactivity@3.5.47':
     resolution: {integrity: sha512-6iuspHOyn9yenqhwELQiOeBa+JX3bpLVadwg8cwNkslqcOJZHuSUsbF7EUw92nV4ifKjZzF78EQnLThHwOnfAA==}
@@ -1527,8 +1527,8 @@ packages:
   '@vue/shared@3.5.47':
     resolution: {integrity: sha512-MrIBiAoWPEs9NBg2ZElTghaUMDfpVL+Zbogw31saY9vmHXShBncOAUzuYkAVASRWB3AsDhgCcn8L9LDG7Lez2Q==}
 
-  '@vue/typescript-plugin@3.4.1':
-    resolution: {integrity: sha512-uLsPuy2LGgtQ8An/ZWRE2UISGZSUIbE1PIO3kOe9yLCp9li5N+OWEa/Dib3fKj/FPKQZztaTYIZOhe9MA2rwqA==}
+  '@vue/typescript-plugin@3.4.2':
+    resolution: {integrity: sha512-WFRRt9yXlsfzOyAmz2z6BgNMbFzMB8l3FVOut+u7LzXzBryIFIm7ctcfzcmTc9xNYHvqCjf7ubEsGW34KnVY6w==}
 
   '@whatwg-node/disposablestack@0.0.6':
     resolution: {integrity: sha512-LOtTn+JgJvX8WfBVJtF08TGrdjuFzGJc4mkP8EdDI8ADbvO7kiexYep1o8dwnt0okb0jYclCDXF13xU7Ge4zSw==}
@@ -3606,8 +3606,8 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-component-meta@3.4.1:
-    resolution: {integrity: sha512-sio/QRygJNrAYshKPhWgvZsG0/BSo+5PkXTIP6xutyZNxBViuQk/kb+3SZ+Tt4KHkPt20XIpYyZYe/GgB2YiQA==}
+  vue-component-meta@3.4.2:
+    resolution: {integrity: sha512-gVPtvCJ9ESA5gSwWH6LYven/mqFRN+TZxdyLdF9Tj/oFjvsv2WkJfqW92pmoiErQQOKG/POOIXOEDdnC3T7GGg==}
     peerDependencies:
       typescript: '*'
     peerDependenciesMeta:
@@ -5231,7 +5231,7 @@ snapshots:
       '@vue/compiler-dom': 3.5.47
       '@vue/shared': 3.5.47
 
-  '@vue/language-core@3.4.1':
+  '@vue/language-core@3.4.2':
     dependencies:
       '@volar/language-core': 2.4.33
       '@vue/compiler-dom': 3.5.47
@@ -5249,19 +5249,19 @@ snapshots:
       pug-parser: 6.0.0
       vscode-languageserver-textdocument: 1.0.16
 
-  '@vue/language-server@3.4.1(typescript@7.0.2)':
+  '@vue/language-server@3.4.2(typescript@7.0.2)':
     dependencies:
       '@volar/language-server': 2.4.33(typescript@7.0.2)
-      '@vue/language-core': 3.4.1
-      '@vue/language-service': 3.4.1(typescript@7.0.2)
-      '@vue/typescript-plugin': 3.4.1(typescript@7.0.2)
+      '@vue/language-core': 3.4.2
+      '@vue/language-service': 3.4.2(typescript@7.0.2)
+      '@vue/typescript-plugin': 3.4.2(typescript@7.0.2)
       typescript: 7.0.2
       vscode-uri: 3.2.0
 
-  '@vue/language-service@3.4.1(typescript@7.0.2)':
+  '@vue/language-service@3.4.2(typescript@7.0.2)':
     dependencies:
       '@volar/language-service': 2.4.33(typescript@7.0.2)
-      '@vue/language-core': 3.4.1
+      '@vue/language-core': 3.4.2
       '@vue/shared': 3.5.47
       path-browserify: 1.0.1
       volar-service-css: 0.0.72(@volar/language-service@2.4.33(typescript@7.0.2))
@@ -5300,13 +5300,13 @@ snapshots:
 
   '@vue/shared@3.5.47': {}
 
-  '@vue/typescript-plugin@3.4.1(typescript@7.0.2)':
+  '@vue/typescript-plugin@3.4.2(typescript@7.0.2)':
     dependencies:
       '@volar/typescript': 2.4.33(typescript@7.0.2)
-      '@vue/language-core': 3.4.1
+      '@vue/language-core': 3.4.2
       '@vue/shared': 3.5.47
       path-browserify: 1.0.1
-      vue-component-meta: 3.4.1(typescript@7.0.2)
+      vue-component-meta: 3.4.2(typescript@7.0.2)
     transitivePeerDependencies:
       - typescript
 
@@ -7440,10 +7440,10 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-component-meta@3.4.1(typescript@7.0.2):
+  vue-component-meta@3.4.2(typescript@7.0.2):
     dependencies:
       '@volar/typescript': 2.4.33(typescript@7.0.2)
-      '@vue/language-core': 3.4.1
+      '@vue/language-core': 3.4.2
       path-browserify: 1.0.1
     optionalDependencies:
       typescript: 7.0.2

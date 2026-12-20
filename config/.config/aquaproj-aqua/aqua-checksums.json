@@ -201,28 +201,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.15/uv-aarch64-apple-darwin.tar.gz",
-      "checksum": "FD5DE59C5E2BB987EE79ECFC4176973A0AD0BEFA8A8833E2DBF09A17678A6C21",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "12D7E5283A4107716389940D8B7B9EFF3E5E8152EDF3CF51B26D3A7B6736B4AB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "EAB6756903BFBAF27015064EFA62CF673666824AF90CAE099F5BA309005FD133",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "3DBBF7B37A9D0AF4522AC710A56B76217EE99679F4ADED4B1CEB6F72EE37D825",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.15/uv-x86_64-apple-darwin.tar.gz",
-      "checksum": "75E3AB5A3697D6DCC63C1A164D22E1737B7F3D14F81EE0A139EAE6727F95DEF5",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "EB37547E938896BCAA35FB0D7E52B41CB5F62CF4E41F5EA5CC676216E8EF25FF",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.15/uv-x86_64-pc-windows-msvc.zip",
-      "checksum": "ACD56D3AA1F34368C52F7F5D3230ABDF3E17F43247C396C0096821F5219B5C6C",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "36F0B1614657755DB8782842A627BC56F293A6275CFC5D14FA2D62B215646A55",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "9312D81A64FC84137F4DADCD7159DBE5D646ABB5D1D409A7F3C5A3BA2F6EED3B",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "FC144C577172CBFA374CBA6D7C5495007E9D176CC8EEA57B028797E8CCE817D5",
       "algorithm": "sha256"
     },
     {

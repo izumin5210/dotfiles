@@ -44,9 +44,7 @@ packages:
   - name: grafana/jsonnet-language-server@v0.18.0
   - name: LuaLS/lua-language-server@3.19.4
   # CLI for cloud services
-  - name: auth0/auth0-cli@v1.40.0
   - name: aws/aws-cli@2.44.8
-  - name: stripe/stripe-cli@v1.55.20
   # tools
   - name: junegunn/fzf@v0.76.0
   - name: BurntSushi/ripgrep@16.0.0

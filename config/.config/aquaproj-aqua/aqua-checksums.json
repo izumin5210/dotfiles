@@ -216,36 +216,6 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/auth0/auth0-cli/v1.40.0/auth0-cli_1.40.0_Darwin_arm64.tar.gz",
-      "checksum": "8A4414CB92857A39DB1D5B44EBD63F1A968F30A2307392A019BB484F2F4756E4",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/auth0/auth0-cli/v1.40.0/auth0-cli_1.40.0_Darwin_x86_64.tar.gz",
-      "checksum": "5A44E77793D20A73DB90F90E0370D0968EEA01053498E727FFF6F250F54DD1A7",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/auth0/auth0-cli/v1.40.0/auth0-cli_1.40.0_Linux_arm64.tar.gz",
-      "checksum": "73CA4E6CD7A46D935F8497A3B46A09131AD851AA51F00EA20F7A880EADE1C6E7",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/auth0/auth0-cli/v1.40.0/auth0-cli_1.40.0_Linux_x86_64.tar.gz",
-      "checksum": "2C4324297DAE5B3C94030FD336B08C48F91FEC01FA8FC43439547C3FAAC31DCF",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/auth0/auth0-cli/v1.40.0/auth0-cli_1.40.0_Windows_arm64.zip",
-      "checksum": "CAE8125B22C41F345CA2C2B5749DFB3C62EE1D3BAE823C0C70CB249BC1A901A9",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/auth0/auth0-cli/v1.40.0/auth0-cli_1.40.0_Windows_x86_64.zip",
-      "checksum": "B172465F6BD07F4F8040638208D1EE0CB17B8228069434F758A3C05C713AEA10",
-      "algorithm": "sha256"
-    },
-    {
       "id": "github_release/github.com/bufbuild/buf/v1.76.0/buf-Darwin-arm64.tar.gz",
       "checksum": "07731B0EB0043094255D25EBC984993AD893CE7FD3F6FAD6D3A30A3BAB9F2C13",
       "algorithm": "sha256"
@@ -993,31 +963,6 @@
     {
       "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz",
       "checksum": "E37C84A07C3ED34DA273934C2474380DDAC1F1C67A6593051E8A938B04E3E168",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.20/stripe_1.55.20_linux_arm64.tar.gz",
-      "checksum": "52641505347D34C18AA0C08E3CF9166ABE30D398A3DC9109EC4CFBC6F51EE38E",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.20/stripe_1.55.20_linux_x86_64.tar.gz",
-      "checksum": "FE1354DC912BBED29C2EC0DD8E30F20D1346BCE90AD51D08052603680CF0DD1F",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.20/stripe_1.55.20_mac-os_arm64.tar.gz",
-      "checksum": "043AAFAA2B4BDB346ECF0E1EDBA8AF1E5F4B4DE77EA5D4A4217A17E5CDE05417",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.20/stripe_1.55.20_mac-os_x86_64.tar.gz",
-      "checksum": "A95C2B98866E8B4E672858F2E8E8FA68B02667059784D323692BC68CE241A7D0",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/stripe/stripe-cli/v1.55.20/stripe_1.55.20_windows_x86_64.zip",
-      "checksum": "5BD611FCCE804EE378B8D40CE259D518BBDEF8907D52160EF7EC02895A8BE116",
       "algorithm": "sha256"
     },
     {

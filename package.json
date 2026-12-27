@@ -9,7 +9,7 @@
     "@playwright/mcp": "0.0.88",
     "@prisma/language-server": "31.13.0",
     "@tailwindcss/language-server": "0.16.0",
-    "@upstash/context7-mcp": "4.9.14",
+    "@upstash/context7-mcp": "4.9.19",
     "@vtsls/language-server": "0.3.0",
     "@vue/language-server": "3.4.3",
     "any-script-mcp": "0.3.0",

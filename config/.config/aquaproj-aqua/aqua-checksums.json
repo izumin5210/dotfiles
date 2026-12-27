@@ -486,33 +486,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_darwin_amd64",
-      "checksum": "2AFE97DA19E829E07DEBF4D6BA24B2E5DDC4CCE837D80ECC6365A51201CB814B",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_darwin_amd64",
+      "checksum": "1C44B882BD9DBBC492CFB8334D087469452D5EBD7893F99F164468A61CAAB304",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_darwin_arm64",
-      "checksum": "C9637366323551ED149AFBC1C3BE72C7B82BCF0DA57A786046080109294A7FA5",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_darwin_arm64",
+      "checksum": "D770ACECFFDB5B8EE81B3749045EB0C2031C29FDC080813D7B7A691080D5FCB2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_linux_amd64",
-      "checksum": "1D4327C93505570D9E5BFE43C3B14DA669C2E929C4ADA3FCD6B4BF97C7CFF34E",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_linux_amd64",
+      "checksum": "7F636BBC96DF3E32A2FDBCB068333FB9EABD15D6F0B4BD09524B6AB2B2CB38D9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_linux_arm64",
-      "checksum": "6CFC48E9BCEA7EBFAF85FCD51B4C09D8E26F93978BC352EEF6B3AEA4FB844440",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_linux_arm64",
+      "checksum": "42C77C6843E6A134649DC6CE410CA9F13180DC3CD65654F91F19DAA2EC3385D6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_windows_amd64.exe",
-      "checksum": "805B70884D202ED6F8568607D4D94A3BFE0318EA6902E904C673BE0C43D3CD41",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_windows_amd64.exe",
+      "checksum": "B4F61B0067813894D834A1A9E9B2ACAD2F7A2B6C6492792551C36A633CB3EC75",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_windows_arm64.exe",
-      "checksum": "E6897D77CD9614BB42E7A2E9CF2A96A8D2B1963D99486B7C68583A3DC1639B37",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_windows_arm64.exe",
+      "checksum": "92144CCBAB478D99FFD7CF984031E83C93E06A21C8864ED0BD7CA7992A48F4B5",
       "algorithm": "sha256"
     },
     {

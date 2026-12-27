@@ -456,11 +456,6 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/go-delve/delve/v1.26.3/dlv_1.26.3_windows_arm64.zip",
-      "checksum": "906E942B9FE00FC43770151F378B2E3CFF2777030D70E338E7B51ED77CEB588B",
-      "algorithm": "sha256"
-    },
-    {
       "id": "github_release/github.com/golangci/golangci-lint/v2.15.0/golangci-lint-2.15.0-darwin-amd64.tar.gz",
       "checksum": "767B899A28285E88DED2823D5DCC4BC5EF681173EB2D80F029A7B17EE4ECE3B8",
       "algorithm": "sha256"
@@ -1326,8 +1321,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.594.0/registry.yaml",
-      "checksum": "95FD865CF0477121F0C95AF5E9FD94181BE1F57473F4DE126CB427D620659A39",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.610.0/registry.yaml",
+      "checksum": "3BC9BF3A95178037F6DE3FC935A76184B68EF3CF96FB91F49F360F44B4E1E958",
       "algorithm": "sha256"
     }
   ]

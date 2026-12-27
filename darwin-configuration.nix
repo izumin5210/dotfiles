@@ -69,6 +69,7 @@
       "raycast"
       "setapp"
       "nikitabobko/tap/aerospace"
+      "stablyai/orca/orca"
     ]
     ++ (lib.optionals (!isWorkMac) [
       "1password"

@@ -2,10 +2,6 @@
   "any-scripts": {
     "command": "any-script-mcp"
   },
-  "deepwiki": {
-    "type": "http",
-    "url": "https://mcp.deepwiki.com/mcp"
-  },
   "playwright": {
     "command": "playwright-mcp",
     "args": ["--extension"]

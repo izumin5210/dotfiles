@@ -306,28 +306,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-aarch64-apple-darwin.zip",
-      "checksum": "09A92F9C78AE8F6215631156DD5585F038AA81F9E20D185D6F8A7DCFE925E17F",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-aarch64-apple-darwin.zip",
+      "checksum": "CA251CC3A3E5372D6E3E45FE897F618B85B810996D23397D5C07C2581E7D0B85",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-aarch64-unknown-linux-gnu.zip",
-      "checksum": "038787CEF2029B4C8260ABFEA17BBFD7B7AF2D62E023D4D629D0006848C36DF1",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "1BD35139F9C0834E9B79D251584109CBE645954262F6378DE313DAE527D98E2C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-x86_64-apple-darwin.zip",
-      "checksum": "A9B39EF1FB1839EB3A5C37573F3967CE43BE4EA0CC0592CACEC7A924B2F9E6CB",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-apple-darwin.zip",
+      "checksum": "23CF3F22B41BED39EB3B417F75420125241A6813F82D2E13C582B3D7DA54F26C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
-      "checksum": "EFDEB5D780FABA02B4AF2DDDAAAE6B360C188F97F0E43774DF56E0240B7AEADE",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "A450F28DE01BCAD49005EB4A1963883E871C19A0A1F642292882E5D079F3482D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-x86_64-unknown-linux-gnu.zip",
-      "checksum": "96D071A7EFE3104F3AAB665EA4CFD7BE8268A9B0E1ECDB4648B0108DA91DD909",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "8CE63C0F2940D01C56D01C24669876398F2308ACE98791F0648E882E09CB2B63",
       "algorithm": "sha256"
     },
     {

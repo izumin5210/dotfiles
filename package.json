@@ -17,7 +17,7 @@
     "chrome-devtools-mcp": "1.15.0",
     "dockerfile-language-server-nodejs": "0.15.0",
     "gh-actions-language-server": "0.0.3",
-    "graphql-language-service-cli": "4.0.1",
+    "graphql-language-service-cli": "5.0.0",
     "o3-search-mcp": "0.0.9",
     "skills": "1.10.1",
     "typescript": "7.1.2",

@@ -31,7 +31,7 @@ packages:
   - name: neovim/neovim@v0.13.0
   - name: tree-sitter/tree-sitter@v0.27.3
   # shell
-  - name: starship/starship@v1.27.0
+  - name: starship/starship@v1.28.1
   - name: rossmacarthur/sheldon@0.8.6
   # tmux
   - name: tmux/tmux-builds@v3.8

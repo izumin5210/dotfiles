@@ -816,28 +816,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-darwin-aarch64.zip",
-      "checksum": "B5D6BC2E13CAF14E57C89661E89EFD073FF16165B41BFE43882616410609CD10",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-darwin-aarch64.zip",
+      "checksum": "F194C2C97C18CF3B1E55B5BE86BCC6F31D8FB614E196DA266986DF44027E6E67",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-darwin-x64.zip",
-      "checksum": "A4972E778CCE4B6A194D7D289F326AA61576D71D80B7A53E9DA2F3739566E5FD",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-darwin-x64.zip",
+      "checksum": "02FC11BF84AE4FC0FF8B63E744F4E25599A277109E144F65B0E2F491BC9E29D5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-linux-aarch64.zip",
-      "checksum": "18656A3BF0EA5641F5796AE4213B75255579A70A0FDED2F337933785568CDF84",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-linux-aarch64.zip",
+      "checksum": "24F0230BCB70747CF48920197A22BA4E057D67636381A3A764B6A77F7062F159",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-linux-x64.zip",
-      "checksum": "94559B3B528995A49452F9F2404CEC74F2EFD7D06E0A000A8CD214B02C3666EB",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-linux-x64.zip",
+      "checksum": "A88270D43012C3DD0BF41F1977AF753851C383B179C889AE1DBA822C43533B8E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-windows-x64.zip",
-      "checksum": "815AB45EC7F549ABF87E6869584B506EAB088E24225683957B7E150B47D6DE30",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-windows-x64.zip",
+      "checksum": "A0D14CDAC6A3B97CB232FA0786FD371F2634241067E3E6B7F0ED73DCB3054511",
       "algorithm": "sha256"
     },
     {

@@ -361,33 +361,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.darwin-amd64",
-      "checksum": "24FB9CE48B563D7E9FBDD3A4E3E836941654A31CE3E67EBA9EAAFC3DCD8AE73B",
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.darwin-amd64",
+      "checksum": "91AD9CE96E156065BA2C751A7392EE748FA8E49B063E14D7203DF6E957C212F9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.darwin-arm64",
-      "checksum": "4F569F3A36732BFD8B8FEA7BFCC6AD87A59745C109022164D0CA4832451D5369",
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.darwin-arm64",
+      "checksum": "30443C413E74614A53DEB90234E9C97661B1041A0F4ACA601CEB482A578AE8B6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.linux-amd64",
-      "checksum": "1F1B93DD6F38523FDE26DFAC96151EF9D31A374E3005CD3345FB93555AE0C9B5",
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.linux-amd64",
+      "checksum": "148820A187930D36CA6A204504E5CDB30D8396CD1A97E64C3B3F10D793C11247",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.linux-arm64",
-      "checksum": "2A9CEF8D73521D6A3EC3F2871C4B747B8C4CC038628C1B57A7EFA42B393A2D82",
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.linux-arm64",
+      "checksum": "EC2A32DBE2F19DD085BD9315A1B4EA88B55EC288AA7EABE8723490BAF466CB23",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.windows-amd64",
-      "checksum": "D96FC8B7CF020C2D4C1DBBC2CCEC5FD1CAB05B51C491F02C8527A7FA6C50A1CD",
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.windows-amd64.exe",
+      "checksum": "62A6A16A3473B8E03C2CDC4E2099655BD4284F6DA92122B96D78CDCE724D4064",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.windows-arm64",
-      "checksum": "6802F722F5EF12562D6E3E15C26F39E34B337E5BE12EA22F17284552CD782298",
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.windows-arm64.exe",
+      "checksum": "D764268F5090EF9FB3B0219C410FEAAA00DC514454E47B40D179D207E7190D35",
       "algorithm": "sha256"
     },
     {
@@ -406,28 +406,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-darwin-arm64-1.577.0.zip",
-      "checksum": "86719065F0F3656C59E18FF882A6345F582554D3799D9FFFE363F21B40D90C80",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-darwin-arm64-1.583.0.zip",
+      "checksum": "66C6CDA6A3468078DE801034F46BF991BB6D845ED16D4831B5495D8AA077517F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-darwin-x64-1.577.0.zip",
-      "checksum": "1BF505119625D1C1FE477548FA44CF77EDCCE699CD5BDAADCC78E23A5F82D9DB",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-darwin-x64-1.583.0.zip",
+      "checksum": "D1FC2EF0F9112220299F6377EC86F8D2D4676284592504726549CEE08FCA5C1C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-linux-arm64-1.577.0.zip",
-      "checksum": "109D607A2F92954824CC9F6F33EF51A2944595F29AE5576688E515C3B8214B88",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-linux-arm64-1.583.0.zip",
+      "checksum": "416A13C342826EBA40DDFC27F9C3FA4F147336E0BF12BCC790B4EB0AB9851172",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-linux-x64-1.577.0.zip",
-      "checksum": "E9B35EE13ABD1347231CC6EAAB92424A450754230D18DFB7BDF631C08AAAF289",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-linux-x64-1.583.0.zip",
+      "checksum": "CBD6474A0C386C015C8D700BF022D147D011F32285CBD4768917BD6BD7D06BB9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-win32-x64-1.577.0.zip",
-      "checksum": "AD9C5922E47542D590F762E937F6BB294AC81ED8DF0D9D618A0C26950F2EBBB8",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-win32-x64-1.583.0.zip",
+      "checksum": "4033E9AFF7478264C83ECA6049C8494A5ED51A3B6B54811C24DC42270C2BD81A",
       "algorithm": "sha256"
     },
     {
@@ -486,33 +486,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_darwin_amd64",
-      "checksum": "2AFE97DA19E829E07DEBF4D6BA24B2E5DDC4CCE837D80ECC6365A51201CB814B",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_darwin_amd64",
+      "checksum": "1C44B882BD9DBBC492CFB8334D087469452D5EBD7893F99F164468A61CAAB304",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_darwin_arm64",
-      "checksum": "C9637366323551ED149AFBC1C3BE72C7B82BCF0DA57A786046080109294A7FA5",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_darwin_arm64",
+      "checksum": "D770ACECFFDB5B8EE81B3749045EB0C2031C29FDC080813D7B7A691080D5FCB2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_linux_amd64",
-      "checksum": "1D4327C93505570D9E5BFE43C3B14DA669C2E929C4ADA3FCD6B4BF97C7CFF34E",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_linux_amd64",
+      "checksum": "7F636BBC96DF3E32A2FDBCB068333FB9EABD15D6F0B4BD09524B6AB2B2CB38D9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_linux_arm64",
-      "checksum": "6CFC48E9BCEA7EBFAF85FCD51B4C09D8E26F93978BC352EEF6B3AEA4FB844440",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_linux_arm64",
+      "checksum": "42C77C6843E6A134649DC6CE410CA9F13180DC3CD65654F91F19DAA2EC3385D6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_windows_amd64.exe",
-      "checksum": "805B70884D202ED6F8568607D4D94A3BFE0318EA6902E904C673BE0C43D3CD41",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_windows_amd64.exe",
+      "checksum": "B4F61B0067813894D834A1A9E9B2ACAD2F7A2B6C6492792551C36A633CB3EC75",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.17.0/jsonnet-language-server_0.17.0_windows_arm64.exe",
-      "checksum": "E6897D77CD9614BB42E7A2E9CF2A96A8D2B1963D99486B7C68583A3DC1639B37",
+      "id": "github_release/github.com/grafana/jsonnet-language-server/v0.18.0/jsonnet-language-server_0.18.0_windows_arm64.exe",
+      "checksum": "92144CCBAB478D99FFD7CF984031E83C93E06A21C8864ED0BD7CA7992A48F4B5",
       "algorithm": "sha256"
     },
     {
@@ -816,28 +816,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-darwin-aarch64.zip",
-      "checksum": "B5D6BC2E13CAF14E57C89661E89EFD073FF16165B41BFE43882616410609CD10",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-darwin-aarch64.zip",
+      "checksum": "F194C2C97C18CF3B1E55B5BE86BCC6F31D8FB614E196DA266986DF44027E6E67",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-darwin-x64.zip",
-      "checksum": "A4972E778CCE4B6A194D7D289F326AA61576D71D80B7A53E9DA2F3739566E5FD",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-darwin-x64.zip",
+      "checksum": "02FC11BF84AE4FC0FF8B63E744F4E25599A277109E144F65B0E2F491BC9E29D5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-linux-aarch64.zip",
-      "checksum": "18656A3BF0EA5641F5796AE4213B75255579A70A0FDED2F337933785568CDF84",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-linux-aarch64.zip",
+      "checksum": "24F0230BCB70747CF48920197A22BA4E057D67636381A3A764B6A77F7062F159",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-linux-x64.zip",
-      "checksum": "94559B3B528995A49452F9F2404CEC74F2EFD7D06E0A000A8CD214B02C3666EB",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-linux-x64.zip",
+      "checksum": "A88270D43012C3DD0BF41F1977AF753851C383B179C889AE1DBA822C43533B8E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-windows-x64.zip",
-      "checksum": "815AB45EC7F549ABF87E6869584B506EAB088E24225683957B7E150B47D6DE30",
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.5.0/bun-windows-x64.zip",
+      "checksum": "A0D14CDAC6A3B97CB232FA0786FD371F2634241067E3E6B7F0ED73DCB3054511",
       "algorithm": "sha256"
     },
     {
@@ -1011,33 +1011,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-apple-darwin.tar.gz",
-      "checksum": "5362DA8CB2928F98F3CE0FFDA697CF0F8DE70081DB000DAE316D6D3A404F6CF0",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-aarch64-apple-darwin.tar.gz",
+      "checksum": "96FA6D873E164A4A426BDF4189858C6B8CCF7D29375CA2F5B2E6F8082509C8E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-pc-windows-msvc.zip",
-      "checksum": "1822B6CF1AF28071B056976D3F445359D61DF324918FFE76C6D0F851EEF9366F",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-aarch64-pc-windows-msvc.zip",
+      "checksum": "8036AA2D863278520252406757E55966E870B3EE5DAF5BFD4B521C78B7D280D1",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "341F5CBF24699FA0B27EC88965AD25F862EA09E15D35A543FD6FFDFF1D2AA00D",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "D75976C3C9DC52DA148657E7615AC04F7AA93AE0C87E5C67CD938E252812BDB4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-x86_64-apple-darwin.tar.gz",
-      "checksum": "344E4D38787E0AA86DD522AE5462E6FB6DA1227691F81A79FFED480A4563CCB3",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-apple-darwin.tar.gz",
+      "checksum": "D889EDE64E6ADFC030C3C096BA876F36AC2F9CCBF65E77A97541720EBB300F7E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-x86_64-pc-windows-msvc.zip",
-      "checksum": "7764F861805376AF2812DD78C84FADC16B714CF3F346BAED9B597BFDA8484403",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-pc-windows-msvc.zip",
+      "checksum": "902E7E321B0021E88A27D4FAABD0D04798346A18721B857F139EF62E2D532601",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "10C8EB4CB3B761D9BF59EA828444C2DAB36C900B7D69A69E08814B286969DF89",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "E37C84A07C3ED34DA273934C2474380DDAC1F1C67A6593051E8A938B04E3E168",
       "algorithm": "sha256"
     },
     {
@@ -1246,18 +1246,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.7.pkg",
-      "checksum": "1B127928D0AB5383FBEBA6AF3CE03ADB67B43D8A8D068C4873EFBE9C627A8958",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.44.8.pkg",
+      "checksum": "ACD55A7F008DEB7D7E76A8E2BB6EA59E699F6765FA4AF69A042D8DB30B9D27B0",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.7.zip",
-      "checksum": "823285D1DFB9ED0F1DF8A5AC28591A58D574FBF4680DF53D74452E9A44937557",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.8.zip",
+      "checksum": "6310548FA94E90BFA2A789495D841076A5997AE484EDE67DCA89C7E649A8E348",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.7.zip",
-      "checksum": "392C068DBE744158B8D78B799D45CE2CAB314718A59C52CA87F1A023351260C7",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.8.zip",
+      "checksum": "26BCF80DD4A42EA441B4D0E6A993BC517814E4AA2AF56D9B943996148CBEAE32",
       "algorithm": "sha256"
     },
     {

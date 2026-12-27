@@ -33,6 +33,7 @@
           hostname,
           username,
           isWorkMac,
+          isServerMac,
           homeModules ? [ ],
         }:
         nix-darwin.lib.darwinSystem {
@@ -45,7 +46,14 @@
               home-manager.users.${username}.imports = [ ./home.nix ] ++ homeModules;
             }
           ];
-          specialArgs = { inherit inputs username isWorkMac; };
+          specialArgs = {
+            inherit
+              inputs
+              username
+              isWorkMac
+              isServerMac
+              ;
+          };
         };
     in
     {
@@ -54,6 +62,7 @@
         hostname = "fleur";
         username = "izumin";
         isWorkMac = false;
+        isServerMac = false;
       };
 
       # Mac mini, M4 (personal)
@@ -61,6 +70,7 @@
         hostname = "rabbithouse";
         username = "izumin";
         isWorkMac = false;
+        isServerMac = true;
         homeModules = [
           # Only the package comes from Nix. Hermes's Home Manager module is not used because its
           # managed mode rewrites ~/.hermes/.env on every switch and blocks `hermes config set`;
@@ -79,6 +89,7 @@
         hostname = "GFW3CPVPT2";
         username = "masayuki.izumi";
         isWorkMac = true;
+        isServerMac = false;
       };
     };
 }

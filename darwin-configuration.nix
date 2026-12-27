@@ -2,6 +2,7 @@
   pkgs,
   lib,
   username,
+  isServerMac,
   isWorkMac,
   ...
 }:
@@ -67,28 +68,23 @@
       "obsidian"
       "raycast"
       "setapp"
-      "spotify"
-      "tabtab"
-      "thebrowsercompany-dia"
-      "visual-studio-code"
       "nikitabobko/tap/aerospace"
     ]
     ++ (lib.optionals (!isWorkMac) [
       "1password"
       "google-chrome"
+    ])
+    ++ (lib.optionals (!isWorkMac && !isServerMac) [
       "steam"
     ])
-    ++ (lib.optionals isWorkMac [
-      "notion"
+    ++ (lib.optionals (!isServerMac) [
+      "spotify"
     ]);
     masApps = {
       # ...
     }
-    // (lib.optionalAttrs (!isWorkMac) {
+    // (lib.optionalAttrs (!isWorkMac && !isServerMac) {
       "Slack for Desktop" = 803453959;
-    })
-    // (lib.optionalAttrs (isWorkMac) {
-      "Twingate" = 1501592214;
     });
   };
 

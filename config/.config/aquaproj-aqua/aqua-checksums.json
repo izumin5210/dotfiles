@@ -171,8 +171,18 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.358/claude-linux-arm64-musl.tar.gz",
+      "checksum": "BD97FE39C8B96EF7E6E70C35EC78630A1BFCE5AA72E1654785626E34566D0991",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/anthropics/claude-code/v2.1.358/claude-linux-arm64.tar.gz",
       "checksum": "8C9D329420AD10EA5086DABEC1EDCCAA18233C9FDCC76B61C575C499FCC23F97",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/anthropics/claude-code/v2.1.358/claude-linux-x64-musl.tar.gz",
+      "checksum": "9112020FD832F8FC4DE8402AAFB41D12BA0B81266ABCAB73D0349F4C50FBE6E3",
       "algorithm": "sha256"
     },
     {
@@ -786,8 +796,18 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/pnpm/pnpm/v12.26.0/pnpm-linux-arm64-musl.tar.gz",
+      "checksum": "D90EB5287FE7ADC27467D06388E2AAFA37E3982DE2EC4EAA08CD710B9B34B7B1",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/pnpm/pnpm/v12.26.0/pnpm-linux-arm64.tar.gz",
       "checksum": "321767EB7939C3D09577FED77D1C0C1B0802B690000F301382EA0B9297E01C2E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/pnpm/pnpm/v12.26.0/pnpm-linux-x64-musl.tar.gz",
+      "checksum": "69A290BC5F10574BAC61086B969C902F73D979C6A1D81070600BA95408CABBE8",
       "algorithm": "sha256"
     },
     {

@@ -171,18 +171,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.358/claude-linux-arm64-musl.tar.gz",
-      "checksum": "BD97FE39C8B96EF7E6E70C35EC78630A1BFCE5AA72E1654785626E34566D0991",
-      "algorithm": "sha256"
-    },
-    {
       "id": "github_release/github.com/anthropics/claude-code/v2.1.358/claude-linux-arm64.tar.gz",
       "checksum": "8C9D329420AD10EA5086DABEC1EDCCAA18233C9FDCC76B61C575C499FCC23F97",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/anthropics/claude-code/v2.1.358/claude-linux-x64-musl.tar.gz",
-      "checksum": "9112020FD832F8FC4DE8402AAFB41D12BA0B81266ABCAB73D0349F4C50FBE6E3",
       "algorithm": "sha256"
     },
     {
@@ -403,31 +393,6 @@
     {
       "id": "github_release/github.com/eza-community/eza/v0.23.5/eza_x86_64-unknown-linux-musl.tar.gz",
       "checksum": "E06EEBAB74B73D6B7D51A796A353824B001BEA82DF077706382E100815D28904",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-darwin-arm64-1.583.0.zip",
-      "checksum": "66C6CDA6A3468078DE801034F46BF991BB6D845ED16D4831B5495D8AA077517F",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-darwin-x64-1.583.0.zip",
-      "checksum": "D1FC2EF0F9112220299F6377EC86F8D2D4676284592504726549CEE08FCA5C1C",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-linux-arm64-1.583.0.zip",
-      "checksum": "416A13C342826EBA40DDFC27F9C3FA4F147336E0BF12BCC790B4EB0AB9851172",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-linux-x64-1.583.0.zip",
-      "checksum": "CBD6474A0C386C015C8D700BF022D147D011F32285CBD4768917BD6BD7D06BB9",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.583.0/copilot-language-server-win32-x64-1.583.0.zip",
-      "checksum": "4033E9AFF7478264C83ECA6049C8494A5ED51A3B6B54811C24DC42270C2BD81A",
       "algorithm": "sha256"
     },
     {
@@ -851,18 +816,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.26.0/pnpm-linux-arm64-musl.tar.gz",
-      "checksum": "D90EB5287FE7ADC27467D06388E2AAFA37E3982DE2EC4EAA08CD710B9B34B7B1",
-      "algorithm": "sha256"
-    },
-    {
       "id": "github_release/github.com/pnpm/pnpm/v12.26.0/pnpm-linux-arm64.tar.gz",
       "checksum": "321767EB7939C3D09577FED77D1C0C1B0802B690000F301382EA0B9297E01C2E",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/pnpm/pnpm/v12.26.0/pnpm-linux-x64-musl.tar.gz",
-      "checksum": "69A290BC5F10574BAC61086B969C902F73D979C6A1D81070600BA95408CABBE8",
       "algorithm": "sha256"
     },
     {

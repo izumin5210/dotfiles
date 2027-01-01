@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@informalsystems/quint>adm-zip': 0.6.1
+  '@informalsystems/quint>adm-zip': 0.6.3
   '@informalsystems/quint>tar': 8.2.0
 
 importers:
@@ -1477,8 +1477,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  adm-zip@0.6.1:
-    resolution: {integrity: sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==}
+  adm-zip@0.6.3:
+    resolution: {integrity: sha512-f3vcU7RXMwe4j+wyQuFDukdS7intYeaFXfvMf5SfnxjwCmCt3QafEGvrsQvOcyK9SWPyJGXlib4NzxMPKNa1Bg==}
     engines: {node: '>=14.0'}
 
   ajv-draft-04@1.0.0:
@@ -4137,7 +4137,7 @@ snapshots:
       '@types/line-column': 1.0.2
       '@types/lodash.clonedeep': 4.5.0
       '@types/seedrandom': 3.0.8
-      adm-zip: 0.6.1
+      adm-zip: 0.6.3
       antlr4ts: 0.5.0-alpha.4
       chalk: 4.1.2
       cli-progress: 3.12.0
@@ -5118,7 +5118,7 @@ snapshots:
 
   acorn@8.19.0: {}
 
-  adm-zip@0.6.1: {}
+  adm-zip@0.6.3: {}
 
   ajv-draft-04@1.0.0(ajv@8.20.0):
     optionalDependencies:

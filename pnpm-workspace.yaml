@@ -12,5 +12,5 @@ allowBuilds:
   protobufjs: true
   puppeteer: true
 overrides:
-  "@informalsystems/quint>adm-zip": 0.6.1
+  "@informalsystems/quint>adm-zip": 0.6.3
   "@informalsystems/quint>tar": 8.2.0

@@ -1166,18 +1166,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.44.9.pkg",
-      "checksum": "7992D60074AEDDEF9F8F7E6C3A497E2C3D24FF458DFFA1FE54E031C115C2F5DC",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.44.10.pkg",
+      "checksum": "8A885A000D5231CD92CA4A3E24EE1453940B26855167FBD71FF5E11EE65E5540",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.9.zip",
-      "checksum": "F00874927D78921320CA282A988DED2E776D176D26BA8F433CD3B2937690652F",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.10.zip",
+      "checksum": "469277CE294BCDCE45E03F076C04E86FF68BAF06C9DF4C8240B4B37607B7154B",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.9.zip",
-      "checksum": "A3284927F97774184DE34AF867452165DCD6382FDFCE8A01FB9759ACFBAD08B7",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.10.zip",
+      "checksum": "63C906355A263AC275DAD2BC812E2C22652822575B72EE521C3771A6B7C15765",
       "algorithm": "sha256"
     },
     {

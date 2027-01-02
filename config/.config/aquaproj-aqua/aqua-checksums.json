@@ -626,33 +626,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz",
-      "checksum": "BD9BDA839B8C317845F3E1175CF061EC5C2DDF20A29211B3785A866538814BBA",
+      "id": "github_release/github.com/junegunn/fzf/v0.77.0/fzf-0.77.0-darwin_amd64.tar.gz",
+      "checksum": "92B032C369B1170CB11BB6794B22587C5B5F9526B199D61C03F64738CF393A46",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz",
-      "checksum": "F081DC20C9F255B9AD1D4258F4B0CBB62A394783047202C0782F9C1497DE1B0A",
+      "id": "github_release/github.com/junegunn/fzf/v0.77.0/fzf-0.77.0-darwin_arm64.tar.gz",
+      "checksum": "F43E590FDBA241A84B4414FCE7D81DBA0DCE74FD03A4E58CE27F9598940D9483",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
-      "checksum": "7EB7B8DB41CD3D996979CC816E79221613AA841AB895943B4156FCA44177D4A5",
+      "id": "github_release/github.com/junegunn/fzf/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz",
+      "checksum": "20D43040C0E5F188A0C7B24590DD77B7A8AD511DADD37407312ECBDEB7A28831",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz",
-      "checksum": "1C392676742A34BBADBFD8D8B5223836016A6DA9AFDC35E6785E32D57D5E85B4",
+      "id": "github_release/github.com/junegunn/fzf/v0.77.0/fzf-0.77.0-linux_arm64.tar.gz",
+      "checksum": "9411E9793B2F01E355B01FF20E9EBF31EED485B8FF85C9FD9CE0E8EF22F52C3E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-windows_amd64.zip",
-      "checksum": "5D6A8AA923A912CA29E06E954387F7FAE12DB33E65D8B3600E370C2657763C42",
+      "id": "github_release/github.com/junegunn/fzf/v0.77.0/fzf-0.77.0-windows_amd64.zip",
+      "checksum": "1B2336E0BC52DAD38772A1139F6FDD902CF8BD660F2FD0A955E4C504029B4DFC",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-windows_arm64.zip",
-      "checksum": "5D72B6B1678D49466DC694AC4F6937BDBF92ABBCB6DBC7671C2C93D9EC912CA6",
+      "id": "github_release/github.com/junegunn/fzf/v0.77.0/fzf-0.77.0-windows_arm64.zip",
+      "checksum": "6AFAE18CD58F6FB152864A0AA9AA0B65D4F09541F0ADC3479D16DB97C8B5EC3B",
       "algorithm": "sha256"
     },
     {

@@ -541,33 +541,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jesseduffield/lazygit/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz",
-      "checksum": "FE9FEC74347DD42EB82D89C85AD0CFC8182B127D64AB1ABC10168AE5C810862E",
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.69.0/lazygit_0.69.0_darwin_arm64.tar.gz",
+      "checksum": "244401B25C72483CA2DBA9D82D0F1BCC966D8A9447416248E40FCFDA02AFD71C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jesseduffield/lazygit/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz",
-      "checksum": "C1959ACF74A07087EB5892A7064981A16B8438973723950A2936D6E76A3B1901",
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.69.0/lazygit_0.69.0_darwin_x86_64.tar.gz",
+      "checksum": "13AA1D55DF4105924720168FFCDE5EA59D819361854C5189D74806F9221953DA",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jesseduffield/lazygit/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz",
-      "checksum": "13B33EFD07DA18BB72728C794AAFBCD5A5F6DD21AD427A235E4EDF161660CCCE",
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz",
+      "checksum": "AB0770A6FC15F30642F0840B7FA36C50F718B153C4C1D5F81516249B8B3F6F93",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jesseduffield/lazygit/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz",
-      "checksum": "A6D8B2B1E193F5A51CD69D7F33009D38842E57740A38099DEB0A2865CD7C58A4",
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz",
+      "checksum": "D4455E225C3BF0647175FEC5469BA0BD0E356F165D6606C0EA7691D7D1F08108",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jesseduffield/lazygit/v0.68.0/lazygit_0.68.0_windows_arm64.zip",
-      "checksum": "842765E15B6FD4AC6460A689DB2569BB3D051BDD59CE31742C8FF54E816804B0",
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.69.0/lazygit_0.69.0_windows_arm64.zip",
+      "checksum": "DEF1D3E9604381A516A4790D644C3FE1F855241262A35836B942C70C652CC207",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jesseduffield/lazygit/v0.68.0/lazygit_0.68.0_windows_x86_64.zip",
-      "checksum": "B8268B59245B7C78267137000194FF23C9072C9D7797689B82F8C7F67E1687B8",
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.69.0/lazygit_0.69.0_windows_x86_64.zip",
+      "checksum": "B21659EC3CE50D03A357DCF07DA1404ECEA6CADF98AF46672D299D46C0336A96",
       "algorithm": "sha256"
     },
     {

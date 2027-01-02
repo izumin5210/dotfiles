@@ -31,28 +31,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-linux-aarch64.zip",
-      "checksum": "8E67539E5FDF7A81CD03CF592B0DF18D3BB96EE17A5EA5D9BF67B86387B903B0",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-linux-aarch64.zip",
+      "checksum": "C5E4B625C4B2C64BA12B43E3AD762C379C8D61610E144500C29A35547EB83C32",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-linux-x86_64-musl.zip",
-      "checksum": "48EE7DB28346F96F4BD545E190AB080A88A7B5A664E97649CF5D5C60426F402D",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-linux-x86_64-musl.zip",
+      "checksum": "AABE53D02E8F13A8A105A4D440F0352CB6EB4F22989F337C79BC5EF659277856",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-macos-aarch64.zip",
-      "checksum": "DAB9B66D340CA5FFC8225211F1DCF89B84783E09B8CBEC8C518497EBA81F3C42",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-macos-aarch64.zip",
+      "checksum": "34490CC709EECB943296CD4604580A723D875D456A61CF7403875BFD49E486DC",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-macos-x86_64.zip",
-      "checksum": "90779AA873837B2DFF8EB3361BD27950303914C24265A59CAE0A0D0629D71585",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-macos-x86_64.zip",
+      "checksum": "C09647CF6C73B12F943B9423503663E5DC993BA9962FB844E515616AAA595E6D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-windows-x86_64.zip",
-      "checksum": "FD13B4014E3B779C244BBC03F2C282E357F15BC526DE6A6FA5ECBC447538313C",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-windows-x86_64.zip",
+      "checksum": "137708771AFFEB81CAFAE6F16FDC34C8C180A9948F7FB1782379BC46EDC43C50",
       "algorithm": "sha256"
     },
     {
